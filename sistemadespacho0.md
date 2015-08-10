@@ -2,11 +2,11 @@
 ##1. Introduccion
 ##2.Equipo de Trabajo
 <tag>
-<p>Desarrolladores: Cap.Inf.Jorge Gutierrez Chavez</p>
-                    <br>Tte.Cab.Jose Barrientos</br>
-                    <p>Tte.Inf.Anibal Sanusthy Rodriguez</p>
-<p>Scrum Master   : Tte.Cab.Jose Barrientos</p>
-<p>Product Owner  : Cap.Inf.Jorge Gutierrez Chavez</p>
+<p>Desarrolladores: <br>Cap.Inf.Jorge Gutierrez Chavez<br>
+                    Tte.Cab.Jose Barrientos<br>
+                    Tte.Inf.Anibal Sanusthy Rodriguez</p>
+<p>Scrum Master   : <br>Tte.Cab.Jose Barrientos</p>
+<p>Product Owner  : <br>Cap.Inf.Jorge Gutierrez Chavez</p>
 </tag>
 ##3. Requerimientos
 ###3.1. Historial de Usuarios/Criterio de Aceptacion
