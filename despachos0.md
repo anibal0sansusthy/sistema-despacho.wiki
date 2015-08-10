@@ -4,7 +4,7 @@
 ### Equipo de desarrolladores
 '''xml
 Cap.Inf. Ronald Gutierrez Chavez
-Tte.Cab.Grover Salinas Barrientos
+Tte.ing.Grover Salinas Barrientos
 Tte.Inf.Anibal Sansusthy Rodriguez
 
 '''
